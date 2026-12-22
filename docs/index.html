@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Dalga Kafe – Sipariş</title>
+    <script type="module" crossorigin src="./assets/index-dcc42184.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B0z7u5Qs.css">
+  </head>
+  <body>
+    <header class="ust-cubuk">
+      <div class="ust-cubuk-ic">
+        <p class="logo">Dalga Kafe</p>
+        <nav class="sekmeler" aria-label="Sekmeler">
+          <button type="button" class="sekme-butonu" data-sekme="musteri">Müşteri</button>
+          <button type="button" class="sekme-butonu" data-sekme="yonetim">Yönetim</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="kapsayici">
+      <!-- ================= MÜŞTERİ ================= -->
+      <section id="musteri" class="sekme-bolumu" aria-labelledby="musteri-baslik">
+        <h1 id="musteri-baslik">Menü ve sipariş</h1>
+
+        <div class="musteri-duzeni">
+          <div class="menu-alani">
+            <div class="filtreler">
+              <div class="kategori-butonlari" id="kategori-butonlari" role="group" aria-label="Kategoriler"></div>
+
+              <form id="arama-formu" class="arama-formu">
+                <label for="arama-kutusu">Ürün ara</label>
+                <div class="satir">
+                  <input type="search" id="arama-kutusu" name="ara" placeholder="ör. çikolata" />
+                  <button type="submit" class="buton" id="ara-butonu">Ara</button>
+                </div>
+              </form>
+
+              <div class="secenekler">
+                <label class="kutu-etiketi"><input type="checkbox" id="vejetaryen-kutusu" /> Yalnızca vejetaryen</label>
+                <label class="kutu-etiketi"><input type="checkbox" id="stokta-kutusu" /> Yalnızca stokta olanlar</label>
+              </div>
+
+              <div class="siralama-butonlari" role="group" aria-label="Sıralama">
+                <button type="button" class="filtre-butonu" data-sirala="fiyat-artan">Fiyat: artan</button>
+                <button type="button" class="filtre-butonu" data-sirala="fiyat-azalan">Fiyat: azalan</button>
+              </div>
+            </div>
+
+            <p class="istek-yolu" id="istek-yolu"></p>
+            <p class="kur-bilgisi" id="kur-bilgisi"></p>
+            <div id="menu-durum" class="durum-kutusu" hidden></div>
+            <ul id="urun-listesi" class="urun-listesi"></ul>
+          </div>
+
+          <aside class="yan-alan">
+            <section class="kart" aria-labelledby="sepet-baslik">
+              <h2 id="sepet-baslik">Sepet</h2>
+              <ul id="sepet-listesi" class="sepet-listesi"></ul>
+              <p class="sepet-toplam" id="sepet-toplam">Toplam: 0 TL</p>
+              <p class="kucuk-yazi">Kesin tutar sipariş onayında gösterilir.</p>
+
+              <form id="siparis-formu" class="siparis-formu">
+                <label for="masa-no">Masa numarası</label>
+                <input type="number" id="masa-no" name="masaNo" min="1" max="30" required />
+                <button type="submit" class="buton" id="siparis-butonu">Siparişi gönder</button>
+              </form>
+              <div id="siparis-durum" class="durum-kutusu" hidden></div>
+              <div id="siparis-sonuc" class="siparis-ozeti" hidden></div>
+            </section>
+
+            <section class="kart" aria-labelledby="takip-baslik">
+              <h2 id="takip-baslik">Siparişimi takip et</h2>
+              <form id="takip-formu" class="takip-formu">
+                <label for="takip-no">Sipariş numarası</label>
+                <div class="satir">
+                  <input type="number" id="takip-no" name="siparisNo" min="1" required />
+                  <button type="submit" class="buton" id="takip-butonu">Sorgula</button>
+                </div>
+              </form>
+              <div id="takip-durum" class="durum-kutusu" hidden></div>
+              <div id="takip-sonuc" class="siparis-ozeti" hidden></div>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ================= YÖNETİM ================= -->
+      <section id="yonetim" class="sekme-bolumu" aria-labelledby="yonetim-baslik">
+        <h1 id="yonetim-baslik">Yönetim</h1>
+
+        <section class="kart" aria-labelledby="istatistik-baslik">
+          <h2 id="istatistik-baslik">İstatistikler</h2>
+          <div id="istatistik-durum" class="durum-kutusu" hidden></div>
+          <div id="istatistik-kartlari" class="istatistik-kartlari"></div>
+        </section>
+
+        <div class="yonetim-duzeni">
+          <section class="kart" aria-labelledby="form-baslik">
+            <h2 id="form-baslik">Ürün ekle</h2>
+            <div id="urun-form-durum" class="durum-kutusu" hidden></div>
+            <form id="urun-formu" class="urun-formu">
+              <label for="urun-ad">Ad</label>
+              <input type="text" id="urun-ad" name="ad" />
+
+              <label for="urun-kategori">Kategori</label>
+              <select id="urun-kategori" name="kategori"></select>
+
+              <label for="urun-fiyat">Fiyat (TL)</label>
+              <input type="number" id="urun-fiyat" name="fiyat" />
+
+              <label for="urun-aciklama">Açıklama</label>
+              <textarea id="urun-aciklama" name="aciklama" rows="3"></textarea>
+
+              <label class="kutu-etiketi"><input type="checkbox" id="urun-vejetaryen" name="vejetaryen" /> Vejetaryen</label>
+              <label class="kutu-etiketi"><input type="checkbox" id="urun-stokta" name="stokta" checked /> Stokta</label>
+
+              <div class="form-butonlari">
+                <button type="submit" class="buton" id="urun-kaydet">Ekle</button>
+                <button type="button" class="buton buton-ikincil" id="urun-vazgec">Vazgeç</button>
+              </div>
+            </form>
+          </section>
+
+          <section class="kart" aria-labelledby="urunler-baslik">
+            <h2 id="urunler-baslik">Ürünler</h2>
+            <div id="yonetim-urun-durum" class="durum-kutusu" hidden></div>
+            <div class="tablo-sarici">
+              <table class="urun-tablosu">
+                <thead>
+                  <tr>
+                    <th scope="col">Ad</th>
+                    <th scope="col">Kategori</th>
+                    <th scope="col">Fiyat</th>
+                    <th scope="col">Stok</th>
+                    <th scope="col">İşlem</th>
+                  </tr>
+                </thead>
+                <tbody id="yonetim-urunler"></tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+
+        <section class="kart" aria-labelledby="panel-baslik">
+          <h2 id="panel-baslik">Sipariş paneli</h2>
+          <div class="panel-filtreleri">
+            <div class="durum-butonlari" role="group" aria-label="Durum filtresi">
+              <button type="button" class="filtre-butonu" data-durum="">Tümü</button>
+              <button type="button" class="filtre-butonu" data-durum="hazirlaniyor">Hazırlanıyor</button>
+              <button type="button" class="filtre-butonu" data-durum="hazir">Hazır</button>
+              <button type="button" class="filtre-butonu" data-durum="teslim-edildi">Teslim edildi</button>
+            </div>
+            <button type="button" class="buton buton-ikincil" id="panel-yenile">Yenile</button>
+          </div>
+          <div id="panel-durum" class="durum-kutusu" hidden></div>
+          <ul id="siparis-paneli" class="siparis-paneli"></ul>
+        </section>
+      </section>
+    </main>
+
+    <footer class="alt-bilgi">
+      <p>BPR103 Ödev 2 | Yağmur Kaya | 260053027</p>
+    </footer>
+
+  </body>
+</html>

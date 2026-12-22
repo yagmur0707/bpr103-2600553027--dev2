@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "ad": "Türk kahvesi",
+    "kategori": "kahve",
+    "fiyat": 60,
+    "aciklama": "Közde pişirilmiş, bol köpüklü geleneksel Türk kahvesi.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 2,
+    "ad": "Latte",
+    "kategori": "kahve",
+    "fiyat": 85,
+    "aciklama": "Espresso ve kadifemsi süt köpüğüyle hazırlanan yumuşak bir kahve.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 3,
+    "ad": "Filtre kahve",
+    "kategori": "kahve",
+    "fiyat": 70,
+    "aciklama": "Haftalık kavrulmuş çekirdeklerle demlenen sade filtre kahve.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 4,
+    "ad": "Cappuccino",
+    "kategori": "kahve",
+    "fiyat": 85,
+    "aciklama": "Eşit oranda espresso, süt ve yoğun süt köpüğü.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 5,
+    "ad": "Çikolatalı mocha",
+    "kategori": "kahve",
+    "fiyat": 95,
+    "aciklama": "Espresso, sıcak süt ve bitter çikolata sosu.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 6,
+    "ad": "Ev yapımı limonata",
+    "kategori": "soguk-icecek",
+    "fiyat": 75,
+    "aciklama": "Alanya limonlarıyla hazırlanan ferahlatıcı limonata.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 7,
+    "ad": "Buzlu latte",
+    "kategori": "soguk-icecek",
+    "fiyat": 90,
+    "aciklama": "Buz üzerine espresso ve soğuk süt.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 8,
+    "ad": "Karpuz suyu",
+    "kategori": "soguk-icecek",
+    "fiyat": 80,
+    "aciklama": "Taze sıkılmış, buz gibi karpuz suyu.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 9,
+    "ad": "Şeftalili soğuk çay",
+    "kategori": "soguk-icecek",
+    "fiyat": 70,
+    "aciklama": "Demlenmiş siyah çay, şeftali ve nane ile.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 10,
+    "ad": "Soğuk demleme kahve",
+    "kategori": "soguk-icecek",
+    "fiyat": 95,
+    "aciklama": "On iki saat soğuk suda demlenen yumuşak içimli kahve.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 11,
+    "ad": "Frambuazlı cheesecake",
+    "kategori": "tatli",
+    "fiyat": 120,
+    "aciklama": "Kremalı cheesecake üzerinde frambuaz sosu.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 12,
+    "ad": "Çikolatalı brownie",
+    "kategori": "tatli",
+    "fiyat": 95,
+    "aciklama": "Bitter çikolatalı, içi yumuşak brownie.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 13,
+    "ad": "Portakallı kek",
+    "kategori": "tatli",
+    "fiyat": 70,
+    "aciklama": "Alanya portakalının kabuğuyla hazırlanan ev keki.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 14,
+    "ad": "Dondurma kupası",
+    "kategori": "tatli",
+    "fiyat": 110,
+    "aciklama": "Üç top dondurma, çikolata sosu ve fındık.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 15,
+    "ad": "Fırın sütlaç",
+    "kategori": "tatli",
+    "fiyat": 80,
+    "aciklama": "Üzeri kızarmış, tarçınlı geleneksel fırın sütlaç.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 16,
+    "ad": "Kaşarlı tost",
+    "kategori": "atistirmalik",
+    "fiyat": 90,
+    "aciklama": "Bol kaşarlı, çıtır ekmekle hazırlanan tost.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 17,
+    "ad": "Sucuklu tost",
+    "kategori": "atistirmalik",
+    "fiyat": 110,
+    "aciklama": "Kangal sucuk ve kaşarla hazırlanan doyurucu tost.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 18,
+    "ad": "Tavuklu wrap",
+    "kategori": "atistirmalik",
+    "fiyat": 140,
+    "aciklama": "Izgara tavuk, yeşillik ve yoğurtlu sos dürümde.",
+    "vejetaryen": false,
+    "stokta": false
+  },
+  {
+    "id": 19,
+    "ad": "Ton balıklı sandviç",
+    "kategori": "atistirmalik",
+    "fiyat": 130,
+    "aciklama": "Ton balığı, mısır ve marul ile ekşi mayalı ekmekte.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 20,
+    "ad": "Humuslu sandviç",
+    "kategori": "atistirmalik",
+    "fiyat": 115,
+    "aciklama": "Ev yapımı humus, közlenmiş biber ve roka.",
+    "vejetaryen": true,
+    "stokta": false
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "name": "bpr103-odev2-api-260053027",
+  "version": "1.0.0",
+  "description": "Dalga Kafe sipariş sistemi için Node.js + Express REST API",
+  "main": "api/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch api/server.js",
+    "start": "node api/server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}
